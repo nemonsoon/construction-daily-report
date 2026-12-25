@@ -1,2 +1,6 @@
 allowBuilds:
   lefthook: false
+# exceljs 4.4.0 は脆弱性のある unzipper 0.10 を求める。
+# unzipper を使うのは exceljs のストリーム読み込みだけで、この製品は使っていない
+overrides:
+  "exceljs@4>unzipper": ^0.12.5
