@@ -2731,8 +2731,8 @@ packages:
     resolution: {integrity: sha512-aulFJcD6YK8V1G7iRB5tigAP4TsHBZZrOV8pjV++zdUwmeV8uzbY7yn6h9MswN62adStNZFuCIx4haBnRuMDaw==}
     engines: {node: '>=18'}
 
-  systeminformation@5.33.47:
-    resolution: {integrity: sha512-R+z397LyktrWevfplrKROit2DyX2UNcRf+C0+NiBL+8V9KsTB8089b5zmSOzts623GLPK/uqIRwTdYU71hQ07Q==}
+  systeminformation@5.33.48:
+    resolution: {integrity: sha512-7qZDXEC26iTgxbzE1S01LRlMWIpB2EyAzOTHnItP95tN8pdteVvqMssZuEpA+gEZIuTwkPInPeRURm5NNrP2QA==}
     engines: {node: '>=10.0.0'}
     os: [darwin, linux, win32, freebsd, openbsd, netbsd, sunos, android]
     hasBin: true
@@ -3222,7 +3222,7 @@ snapshots:
       object-treeify: 1.1.33
       open: 8.4.2
       picomatch: 4.0.7
-      systeminformation: 5.33.47
+      systeminformation: 5.33.48
       undici: 7.30.5
       which: 4.0.0
       yocto-spinner: 1.2.2
@@ -5450,7 +5450,7 @@ snapshots:
 
   strip-final-newline@4.0.0: {}
 
-  systeminformation@5.33.47: {}
+  systeminformation@5.33.48: {}
 
   tailwindcss@4.3.5: {}
 
